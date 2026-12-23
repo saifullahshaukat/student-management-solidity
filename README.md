@@ -17,3 +17,10 @@ It lets you add a new student, update an existing one, and read a student's data
 ## Screenshot
 
 ![Remix screenshot](screenshot.png)
+
+### Step-by-step screenshots
+
+1. [Contract compiled in Remix](screenshots/1-compiled.png)
+2. [Contract deployed and `addStudent` run](screenshots/2-deployed-added.png)
+3. [`getStudent(1)` after adding](screenshots/3-get-after-add.png)
+4. [`updateStudent` run, then `getStudent(1)` shows the updated record](screenshots/4-updated-final.png)
